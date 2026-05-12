@@ -1,0 +1,45 @@
+agent:
+  agentId: baseAgent_8bf58049-c925-461d-9803-ada880b08018
+  orgId: 55726fe2-8620-4e7f-a449-e4d105511652
+skills:
+  - name: prospecting-skill
+    skillId: a37534ac-6c1d-4c22-a689-2ed11c4c3227
+    version: 1.0.23
+  - name: outreach-skill
+    skillId: fe7c9349-7be0-416a-87c1-7bb7122c6ebf
+    version: 1.0.6
+  - name: reply-handler-skill
+    skillId: 84f4dc91-d886-40a3-82ac-97e41b9d4e55
+    version: 1.0.6
+  - name: meeting-skill
+    skillId: 13e0bd57-21f3-4302-b1f6-9435247051da
+    version: 1.0.1
+  - name: pipeline-skill
+    skillId: 171fbbae-2e8e-46cc-a071-2216cfc628a3
+    version: 1.0.2
+webhooks:
+  - name: email-reply-webhook
+    version: 1.0.0
+    webhookId: 2ff93939-2dfc-4fbb-94f7-5ad434f1ca55
+  - name: email-reply
+    version: 1.0.4
+    webhookId: 9d88762f-9e8d-4a8a-87b6-9d7b61bc8534
+jobs:
+  - jobId: 418bb342-1fe5-4eaa-93bb-d288b5502fbb
+    name: daily-prospecting
+    version: 1.0.4
+  - jobId: 514eb5c1-47c0-48ec-8335-36e4a5661b0c
+    name: daily-outreach
+    version: 1.0.4
+  - jobId: e204c6e8-ebd8-4281-8b8d-9d424495a983
+    name: followup-job
+    version: 1.0.0
+  - jobId: 95fbf61a-9bc7-4bf3-8057-a094ab08e4af
+    name: weekly-report
+    version: 1.0.4
+  - jobId: 91537258-a7a0-47ea-b893-52e357f85e72
+    name: followup
+    version: 1.0.4
+entry: src/index.ts
+language: typescript
+name: creatorflow

@@ -1,0 +1,20 @@
+{
+  "name": "creatorflow-agent",
+  "version": "0.1.0",
+  "description": "Autonomous AI agent for managing creator partnerships at Deel, built on Lua.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "lua-cli": "latest",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "typescript": "latest"
+  }
+}
+
